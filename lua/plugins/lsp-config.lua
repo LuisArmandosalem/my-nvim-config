@@ -31,6 +31,7 @@ return {
         "yamlls",
         "pyright",
         "ruff",
+        "jdtls", -- Java Language Server
       },
     },
     config = function()
@@ -45,6 +46,7 @@ return {
           "yamlls",
           "pyright",
           "ruff",
+          "jdtls",
         },
       })
     end,
@@ -81,6 +83,7 @@ return {
         },
       })
       setup_server("ruff", { capabilities = capabilities })
+      setup_server("jdtls", { capabilities = capabilities })
       setup_server("yamlls", {
         capabilities = capabilities,
         settings = {
